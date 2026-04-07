@@ -1,0 +1,5 @@
+{
+  "name": "ProPOS - Client & Invoice Management",
+  "description": "A production-ready fullstack POS system for service-based businesses to manage clients, appointments, and invoices.",
+  "requestFramePermissions": []
+}
